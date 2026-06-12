@@ -1,0 +1,21 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "clone webiste",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "music"
+  ],
+  "author": "adityaa",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "slugify": "^1.6.6"
+  }
+}
